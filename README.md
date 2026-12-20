@@ -1,7 +1,3 @@
-<<<<<<< HEAD
-# data_management_pharmacy
- Pharmacy accessibility in Milan's neighbourhoods 
-=======
 
 # Pharmacy accessibility and walkability in Milan
 
@@ -96,4 +92,3 @@ The use of generative AI tools in this project is declared in the Generative AI 
 ---
 
 *Last updated: 20 Dec*
->>>>>>> ca60ac5de4bc740ad7132fcafcd6e793b34f62fd

@@ -1,0 +1,7 @@
+# Python virtual environment (stays on the laptop, not on GitHub)
+.venv/
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store
